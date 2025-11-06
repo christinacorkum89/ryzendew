@@ -6,7 +6,8 @@ Choose a topic below to dive in:
 ## Index
 
 - **[Python Notes](https://github.com/ryzendew/subnet-notes/wiki/Python-notes)**: A complete beginner’s guide to Python, covering syntax, data types, functions, OOP, error handling, and advanced topics.  
-- **[Subnet Notes](https://github.com/ryzendew/subnet-notes/wiki/Subnet)**: A clear introduction to subnet masks, IP addressing, and CIDR notation. Includes analogies, binary breakdowns, and cheat sheets for quick reference.
+- **[Subnet Notes](https://github.com/ryzendew/subnet-notes/wiki/Subnet)**: A clear introduction to subnet masks, IP addressing, and CIDR notation. Includes analogies, binary breakdowns, and cheat sheets for quick reference.  
+- **[CSS Notes for Beginners](https://github.com/ryzendew/subnet-notes/wiki/CSS-notes-For-Beginners)**: A comprehensive CSS guide covering syntax, selectors, colors, layouts, flexbox, grid, responsive design, and best practices.
 
 ---
 
@@ -16,3 +17,4 @@ Choose a topic below to dive in:
 | --- | --- |
 | **[Python Notes](https://github.com/ryzendew/subnet-notes/wiki/Python-notes)** | Beginner’s guide to Python programming, from basics to advanced concepts |
 | **[Subnet Notes](https://github.com/ryzendew/subnet-notes/wiki/Subnet)** | Step-by-step subnetting explanations with analogies and cheat sheets |
+| **[CSS Notes for Beginners](https://github.com/ryzendew/subnet-notes/wiki/CSS-notes-For-Beginners)** | Complete CSS guide with examples on selectors, layouts, flexbox, grid, and responsive design |
